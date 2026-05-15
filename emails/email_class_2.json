@@ -1,0 +1,10 @@
+{
+  "category": "work",
+  "priority": "medium",
+  "summary": "Inquiry about potential job opportunities in AI engineering at Al-Jawab.",
+  "requires_action": true,
+  "action_items": [
+    "Respond to the inquiry regarding available positions.",
+    "Provide information on the new office expansion and current hiring needs."
+  ]
+}

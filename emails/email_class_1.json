@@ -1,0 +1,10 @@
+{
+  "category": "urgent",
+  "priority": "high",
+  "summary": "Production server has gone down and requires immediate restart.",
+  "requires_action": true,
+  "action_items": [
+    "Identify root cause of server outage.",
+    "Restart production server as instructed."
+  ]
+}

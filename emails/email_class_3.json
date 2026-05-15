@@ -1,0 +1,19 @@
+{
+  "category": "urgent",
+  "priority": "high",
+  "summary": "Recipe for Chocolate Chip Cookies }",
+
+  "requires_action": true,
+
+  "action_items": [
+    "Preheat oven to 375°F (190°C).",
+    "Mix together 1 cup softened butter, 1 cup white sugar, and 1 cup brown sugar.",
+    "Beat in 2 eggs, then stir in 1 teaspoon vanilla extract.",
+    "Sift together 3 cups all-purpose flour, 1/2 teaspoon baking soda, and 1/2 teaspoon salt.",
+    "Fold the dry ingredients into the wet mixture until just combined.",
+    "Stir in 2 cups chocolate chips (or your favorite mix-ins).",
+    "Using a cookie scoop or spoon, drop rounded tablespoons of dough onto ungreased baking sheets.",
+    "Bake for about 10 minutes or until golden brown.",
+    "Let cool on wire racks before enjoying!"
+  ]
+}
